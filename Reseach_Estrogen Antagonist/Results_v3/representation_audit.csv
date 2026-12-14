@@ -1,0 +1,3 @@
+Representation,Total_Records,Unique_Representations,Repeated_Entries,Repeated_Groups,Records_in_Repeated_Groups,Conflicting_Label_Groups,Records_in_Conflicting_Groups,Groups_with_Different_Structures
+Canonical_SMILES,7873,7852,21,19,40,3,6,0
+Morgan_Fingerprint,7873,7491,382,222,604,27,85,207

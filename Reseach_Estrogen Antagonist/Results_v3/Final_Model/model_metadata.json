@@ -1,0 +1,68 @@
+{
+    "model_version": "v3",
+    "model_name": "RBF SVM",
+    "assay": "Tox21 ER alpha BLA antagonist ratio",
+    "target": "HIT CALL_BLA_Ratio",
+    "fingerprint_type": "Morgan bit fingerprint",
+    "fingerprint_radius": 2,
+    "fingerprint_bits": 2048,
+    "fingerprint_use_chirality": false,
+    "score_type": "decision_function",
+    "score_label": "Predicted activity score",
+    "score_is_probability": false,
+    "cutoff": -0.5992929570030026,
+    "original_cutoff": 0.0,
+    "classification_rule": "Active if decision score >= cutoff",
+    "class_mapping": {
+        "0": "inactive",
+        "1": "active"
+    },
+    "selection_criterion": "Maximum pooled out-of-fold F2",
+    "random_seed": 42,
+    "training_records": 6299,
+    "testing_records": 1574,
+    "validation_folds": 5,
+    "development_active_records": 800,
+    "holdout_active_records": 199,
+    "hyperparameters": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale",
+        "class_weight": "balanced",
+        "probability": false,
+        "cache_size": 1000,
+        "random_state": 42
+    },
+    "development_performance": {
+        "F2": 0.5843101893597836,
+        "Recall": 0.81,
+        "Precision": 0.2763326226012793,
+        "Mean_Fold_AP": 0.435271648432629,
+        "Pooled_OOF_AP": 0.4265685799595102
+    },
+    "holdout_performance": {
+        "Accuracy": 0.7007623888182973,
+        "Balanced_Accuracy": 0.7384723618090452,
+        "Precision": 0.26791808873720135,
+        "Recall": 0.7889447236180904,
+        "Specificity": 0.688,
+        "F1": 0.4,
+        "F2": 0.5680173661360347,
+        "ROC_AUC": 0.8187409776153495,
+        "Average_Precision": 0.4155350920269677
+    },
+    "software_versions": {
+        "scikit_learn": "1.9.1",
+        "numpy": "2.5.3",
+        "pandas": "3.0.6",
+        "joblib": "1.6.0"
+    },
+    "limitations": [
+        "Activity scores are not calibrated probabilities.",
+        "Predictions represent assay activity rather than confirmed receptor-specific antagonism or environmental risk.",
+        "The holdout partition was previously examined during the original analysis.",
+        "The revised cutoff was selected using development out-of-fold scores only.",
+        "Optimized development metrics may contain selection optimism.",
+        "Viability was retained as contextual information and not a predictive feature."
+    ]
+}

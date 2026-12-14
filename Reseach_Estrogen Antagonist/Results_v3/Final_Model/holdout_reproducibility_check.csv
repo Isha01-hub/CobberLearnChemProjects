@@ -1,0 +1,7 @@
+Metric,Original_Result,Reproduced_Result,Difference,Match
+TP,86.0,86.0,0.0,True
+FN,113.0,113.0,0.0,True
+FP,113.0,113.0,0.0,True
+TN,1262.0,1262.0,0.0,True
+Average_Precision,0.4155350920269677,0.4155350920269677,0.0,True
+ROC_AUC,0.8187409776153495,0.8187409776153495,0.0,True

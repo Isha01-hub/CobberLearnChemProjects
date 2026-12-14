@@ -1,0 +1,4 @@
+Ratio_Column,Viability_Column,Total_Records,Identical_Nonmissing_Records,Different_Nonmissing_Records,Both_Missing,One_Missing,Identical_Percentage
+TOXCAST ACTIVE_BLA_Ratio,TOXCAST ACTIVE_BLA_Viability,8305,8305,0,0,0,100.0
+TOXCAST TOTAL_BLA_Ratio,TOXCAST TOTAL_BLA_Viability,8305,8305,0,0,0,100.0
+% TOXCAST ACTIVE_BLA_Ratio,% TOXCAST ACTIVE_BLA_Viability,8305,8305,0,0,0,100.0
