@@ -34,7 +34,7 @@ I collected Group 1 atomic radii and first ionization energies from the Royal So
 With two clusters, lithium and sodium grouped together, while the other four alkali metals formed the second group. With three clusters, the groups were Li–Na, K–Rb, and Cs–Fr. I repeated the analysis with Group 2, where beryllium and magnesium grouped separately from calcium, strontium, barium, and radium. This helped me see how the selected properties and cluster count affect the grouping.
 
 
-##### RESEARCH PROJECT: ESTROGEN_ANTAGONIST ######
+## RESEARCH PROJECT: ESTROGEN_ANTAGONIST 
 **RESEARCH PROJECT: ESTROGEN RECEPTOR ALPHA ANTAGONIST ACTIVITY**
 
  **Can Molecular Structure Guide Chemical Screening of Endocrine Disruptors? Predicting Estrogen Receptor Alpha Antagonist Activity Using Machine Learning Models**
