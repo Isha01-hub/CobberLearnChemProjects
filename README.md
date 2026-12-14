@@ -33,35 +33,41 @@ I added colored nodes and readable text, and compared the original tree with one
 I collected Group 1 atomic radii and first ionization energies from the Royal Society of Chemistry and saved the data with source links. I plotted the trend, standardized the two features, and used KMeans to form clusters with black Xs marking their centers. I also added a loop to try different cluster counts.
 With two clusters, lithium and sodium grouped together, while the other four alkali metals formed the second group. With three clusters, the groups were Li–Na, K–Rb, and Cs–Fr. I repeated the analysis with Group 2, where beryllium and magnesium grouped separately from calcium, strontium, barium, and radium. This helped me see how the selected properties and cluster count affect the grouping.
 
+## Chapter 14: From Numbers to Neighborhoods — How Convolutional Neural Networks See
+### Convolution and Feature Detection
+In this chapter, I explored how Convolutional Neural Networks (CNNs) identify spatial patterns in images using convolution filters and activation functions.
+Using Python, I created a 5 × 5 binary matrix representing a plus sign, where 1 represented a black pixel and 0 represented a white pixel. I applied horizontal, vertical, and diagonal filters using NumPy and SciPy. Zero padding was used to preserve the original image dimensions.
+### Results and Observations
+- The horizontal filter highlighted horizontal edges.
+- The vertical filter highlighted vertical edges.
+- The diagonal filter detected patterns near the intersection, with a maximum activation of 3 and a minimum activation of −3.
+- ReLU converted negative activation values to zero while preserving positive values.
+- Matplotlib was used to visualize and compare the original image, raw feature maps, and ReLU feature maps.
+### What I Learned
+I learned that convolution filters do not recognize an entire object directly. Instead, they detect numerical patterns within small neighborhoods of pixels. Different filters extract different features from the same image. By stacking multiple convolution layers, CNNs can combine simple features into more complex patterns, such as corners, junctions, and shapes.
+This concept is particularly relevant to molecular structure recognition and medical image analysis.
+### Sample Output
+![Convolution Feature Maps](Chapter%2014%20-%20Convolution/Convolution_Feature_Maps.png)
+### Python Code
+[Convolution.py](Chapter%2014%20-%20Convolution/Convolution.py)
+
 
 ## RESEARCH PROJECT: ESTROGEN_ANTAGONIST 
 **RESEARCH PROJECT: ESTROGEN RECEPTOR ALPHA ANTAGONIST ACTIVITY**
 
  **Can Molecular Structure Guide Chemical Screening of Endocrine Disruptors? Predicting Estrogen Receptor Alpha Antagonist Activity Using Machine Learning Models**
-
  ****1. Research Overview**
 The objective of this research project was to investigate whether molecular structural information could be used to predict chemical activity in the Tox21 estrogen receptor alpha (ERα) beta-lactamase (BLA) antagonist assay using machine learning.
-
 The project involved dataset preparation, molecular fingerprint generation, chemical representation auditing, classifier comparison, cross-validation, decision threshold optimization, holdout evaluation, and the development of a graphical user interface (GUI) for chemical screening.
-
 The final model was designed as a prioritization tool to identify chemicals that may warrant further experimental investigation rather than as a replacement for laboratory testing.
-
 **2. Explain the BLA Assay Mechanism**
-
 BLA stands for beta-lactamase, an enzyme used as a reporter to measure estrogen receptor activity. The ERα BLA assay uses genetically modified HEK293 cells containing the estrogen receptor ligand-binding domain attached to a GAL4 DNA-binding domain. Activation of this system stimulates the expression of a beta-lactamase reporter gene.
-
 Beta-lactamase cleaves a fluorescent substrate, shifting its fluorescence from green toward blue. The ratio of blue to green fluorescence provides a measurement of reporter activity.
-
 In antagonist mode, cells are exposed to estrogen and a test chemical. Chemicals that interfere with estrogen-induced receptor activity can reduce reporter expression and consequently decrease the fluorescence ratio.
-
 A paired cell viability assay helps identify chemicals for which reduced reporter activity may be associated with cytotoxicity rather than receptor-specific antagonism.
-
 **3. What Part of the Pathway Does an Active Molecule Disrupt?**
-
 The intended biological endpoint is interference with estrogen receptor activation and subsequent gene transcription. A receptor antagonist may interact with the ligand-binding domain and prevent estrogen from fully activating the receptor.
-
 However, activity in the BLA ratio assay does not necessarily establish direct receptor binding or receptor-specific antagonism. Chemicals may also interfere with cellular processes, reporter activity, or fluorescence measurements.
-
 In this project, activity in the BLA ratio assay was used as the prediction target. The paired viability endpoint was examined separately to provide biological context and identify potential cytotoxicity-related confounding.
 
 Viability information was not included as a predictor because the objective was to predict assay activity using molecular structure alone.
