@@ -1,3 +1,8 @@
+# CobberLearnChem Machine Learning Projects
+This repository contains my Python programming assignments,
+machine learning projects, and independent research completed
+as part of the CobberLearnChem Machine Learning course.
+
 ## AlkaneBoilingPoints
 This simple code plots the number  of carbon atoms in the x-axis and the boiling points of that  alkane on the y-axis. It generates a properly labeled graph using Matplotlib.
 This is part of the CobberLearnChem Machine Learning course through Concordia College.
@@ -27,53 +32,361 @@ I added colored nodes and readable text, and compared the original tree with one
 ## Chapter 10 - ElementClustering
 I collected Group 1 atomic radii and first ionization energies from the Royal Society of Chemistry and saved the data with source links. I plotted the trend, standardized the two features, and used KMeans to form clusters with black Xs marking their centers. I also added a loop to try different cluster counts.
 With two clusters, lithium and sodium grouped together, while the other four alkali metals formed the second group. With three clusters, the groups were Li–Na, K–Rb, and Cs–Fr. I repeated the analysis with Group 2, where beryllium and magnesium grouped separately from calcium, strontium, barium, and radium. This helped me see how the selected properties and cluster count affect the grouping.
-## RESEARCH PROJECT: ESTROGEN_ANTAGONIST
-1. EXPLAIN THE BLA ASSAY MECHANISM
-- BLA stands for beta-lactamase, which is an enzyme used as a reporter to measure estrogen receptor activity. In the estrogen receptor alpha BLA assay, researchers use genetically modified HEK293 cells. These cells contain the estrogen-binding portion of the receptor attached to a GAL4 DNA-binding domain. When this system is activated, it turns on a reporter gene that produces beta-lactamase.
-Beta-lactamase cuts a fluorescent substrate, changing its signal from green toward blue. The assay measures the ratio of blue to green fluorescence. In antagonist mode, the cells are exposed to estrogen and a test chemical together. If the chemical interferes with estrogen-induced receptor activity, the cells produce less beta-lactamase, which lowers the fluorescence ratio compared with estrogen alone.
-A separate viability measurement helps determine whether the reduced signal could be caused by cell damage. This is important because a chemical that harms the cells could lower the reporter signal without specifically blocking the estrogen receptor.
 
-2. WHAT PART OF THE PATHWAY DOES AN ACTIVE MOLECULE DISRUPT?
-   - The intended point of disruption is estrogen receptor activation and the gene transcription that follows. A true antagonist can interact with the receptors' ligand-binding region and prevent estrogen from fully activating it. In the BLA assay, this reduces reporter gene activity and lowers the fluorescence ratio. The assay therefore looks at interference with the cell’s response to estrogen rather than interference with estrogen production.
-   - However, an active result does not prove that the chemical directly binds to the estrogen receptor. Chemicals can also interfere with the reporter system or the fluorescence measurement. Additional testing is needed to confirm the exact mechanism. In our dataset, the chemicals were classified as active in the BLA ratio assay and inactive in the paired viability assay. This makes them candidates for further investigation rather than confirmed estrogen antagonists.
-3. How does the assay apply to women’s health?
-    - This assay is relevant to women’s health because estrogen signaling is important for reproductive function and hormone-responsive tissues. Screening chemicals for interference with estrogen receptors can help researchers identify substances that need further study for possible effects on fertility, pregnancy, and reproductive health.
-    - The assay is also useful in breast cancer research. Some breast cancers depend on estrogen signaling for growth, so blocking that signaling can be helpful. For example, tamoxifen blocks estrogen’s effects in breast tissue. Studying estrogen antagonists can therefore support both environmental health research and drug discovery. However, activity in this assay alone does not show that a chemical is harmful to women or that it would be a safe cancer treatment.
-4. Explain what each column in the dataset represents.
-  - The dataset contains chemical identification information, chemical structure information, and assay results. The suffix BLA_Ratio identifies the receptor-related reporter endpoint, while BLA_Viability identifies the paired cell viability endpoint. Columns with the same measurement name are explained together below:
- i. DTXSID
-A unique substance identifier used in EPA’s chemical database. It helps match the same substance across datasets.
- ii. PREFERRED NAME
-The chemical name selected by the source database.
- iii. CASRN
-The chemical’s CAS Registry Number, which is used to identify the substance.
- iv. MOLECULAR FORMULA
-Shows the elements and number of each type of atom in the chemical. It does not show how the atoms are connected.
- v.MONOISOTOPIC MASS
-The calculated molecular mass using the principal isotope of each element, usually expressed in daltons.
- vi. SMILES
-A text representation of the chemical’s molecular structure, including atom connections and bond types.
- vii. MORGAN_FINGERPRINT
-A computer-generated summary of molecular structure. In this dataset, each fingerprint contains 2,048 zeros and ones. These fingerprints can be used to compare structures or build prediction models.
- viii. TOXCAST ACTIVE_BLA_Ratio and TOXCAST ACTIVE_BLA_Viability
-These appear to represent the overall number of ToxCast assay endpoints in which the chemical was classified as active. The values are identical between the two versions, suggesting that they are chemical-level summaries copied from the source files.
- ix. TOXCAST TOTAL_BLA_Ratio and TOXCAST TOTAL_BLA_Viability
-These appear to represent the total number of ToxCast assay endpoints with results for the chemical. They are also identical between the two versions.
- x. % TOXCAST ACTIVE_BLA_Ratio and % TOXCAST ACTIVE_BLA_Viability
-The percentage of the chemical’s ToxCast endpoints classified as active, calculated approximately as active endpoints divided by total endpoints, multiplied by 100. This is not the percentage of estrogen receptor inhibition.
- xi. HIT CALL_BLA_Ratio and HIT CALL_BLA_Viability
-The final activity classification for each endpoint: Active or Inactive. All 792 chemicals in this dataset are Active in the ratio endpoint and Inactive in the viability endpoint.
- xii. CONTINUOUS HIT CALL_BLA_Ratio and CONTINUOUS HIT CALL_BLA_Viability
-Numerical scores that support the activity classification using the concentration–response data and model fit. They do not measure percent inhibition. Some viability scores are negative, so their exact interpretation depends on the source’s scoring convention.
- xiii. TOP_BLA_Ratio and TOP_BLA_Viability
-The modeled response amplitude from the best-fitting concentration–response curve. Negative values can represent a decrease in the measured signal relative to the reference. TOP is a response measurement, not a concentration.
- xiv. SCALED TOP_BLA_Ratio and SCALED TOP_BLA_Viability
-The modeled response scaled relative to the assay’s activity cutoff. This makes results from endpoints with different response scales easier to compare.
- xv. AC50_BLA_Ratio and AC50_BLA_Viability
-The estimated concentration producing 50% of the modeled maximal response. For reliable active responses within the same assay, a lower AC50 generally indicates greater potency. ToxCast commonly reports these values in micromolar units, but the original export should be checked to confirm the units.
- xvi. LOGAC50_BLA_Ratio and LOGAC50_BLA_Viability
-The base-10 logarithm of AC50. This puts concentrations on a scale that is easier to compare and graph. For example, an AC50 of 10 corresponds to a LOGAC50 of 1.
--  EPA's documentation describes TOP and scaled responses measurements and on the other hand the ToxCast pipeline publication explains the continuous hit calls and AC50 values. The combined dataset contains 792 chemical records, but only 396 have SMILES and Morgan Fingerprints. Also, the viability AC50 values should not be treated as confirmed toxicity concentrations because the viability responses were classified as inactive. Potency estimates from inactive curves are generally not informative. 
+
+##### RESEARCH PROJECT: ESTROGEN_ANTAGONIST ######
+## RESEARCH PROJECT: ESTROGEN RECEPTOR ALPHA ANTAGONIST ACTIVITY
+
+### Can Molecular Structure Guide Chemical Screening of Endocrine Disruptors? Predicting Estrogen Receptor Alpha Antagonist Activity Using Machine Learning Models
+
+### 1. Research Overview
+
+The objective of this research project was to investigate whether molecular structural information could be used to predict chemical activity in the Tox21 estrogen receptor alpha (ERα) beta-lactamase (BLA) antagonist assay using machine learning.
+
+The project involved dataset preparation, molecular fingerprint generation, chemical representation auditing, classifier comparison, cross-validation, decision threshold optimization, holdout evaluation, and the development of a graphical user interface (GUI) for chemical screening.
+
+The final model was designed as a prioritization tool to identify chemicals that may warrant further experimental investigation rather than as a replacement for laboratory testing.
+
+### 2. Explain the BLA Assay Mechanism
+
+BLA stands for beta-lactamase, an enzyme used as a reporter to measure estrogen receptor activity. The ERα BLA assay uses genetically modified HEK293 cells containing the estrogen receptor ligand-binding domain attached to a GAL4 DNA-binding domain. Activation of this system stimulates the expression of a beta-lactamase reporter gene.
+
+Beta-lactamase cleaves a fluorescent substrate, shifting its fluorescence from green toward blue. The ratio of blue to green fluorescence provides a measurement of reporter activity.
+
+In antagonist mode, cells are exposed to estrogen and a test chemical. Chemicals that interfere with estrogen-induced receptor activity can reduce reporter expression and consequently decrease the fluorescence ratio.
+
+A paired cell viability assay helps identify chemicals for which reduced reporter activity may be associated with cytotoxicity rather than receptor-specific antagonism.
+
+### 3. What Part of the Pathway Does an Active Molecule Disrupt?
+
+The intended biological endpoint is interference with estrogen receptor activation and subsequent gene transcription. A receptor antagonist may interact with the ligand-binding domain and prevent estrogen from fully activating the receptor.
+
+However, activity in the BLA ratio assay does not necessarily establish direct receptor binding or receptor-specific antagonism. Chemicals may also interfere with cellular processes, reporter activity, or fluorescence measurements.
+
+In this project, activity in the BLA ratio assay was used as the prediction target. The paired viability endpoint was examined separately to provide biological context and identify potential cytotoxicity-related confounding.
+
+Viability information was not included as a predictor because the objective was to predict assay activity using molecular structure alone.
+
+### 4. How Does the Assay Apply to Women's Health?
+
+Estrogen signaling plays an important role in reproductive development, fertility, pregnancy, bone health, and hormone-responsive tissues.
+
+Identifying environmental chemicals that interfere with estrogen signaling can help prioritize substances for further investigation of potential endocrine-disrupting effects.
+
+Estrogen receptor antagonism is also relevant to breast cancer research. Certain breast cancers depend on estrogen signaling for growth, and therapeutic agents such as tamoxifen interfere with estrogen signaling in breast tissue.
+
+However, activity in this assay alone does not demonstrate adverse human health effects, clinical effectiveness, or therapeutic safety. Additional mechanistic, toxicological, and exposure-related studies are necessary.
+
+### 5. Dataset Description
+
+The dataset was obtained from the EPA CompTox chemical data resources and contained paired ERα BLA antagonist ratio and cell viability assay information.
+
+The original combined dataset contained 8,305 chemical records and 25 variables.
+
+| Dataset characteristic | Number of records |
+|---|---:|
+| Original dataset | 8,305 |
+| Records excluded due to missing SMILES | 432 |
+| Eligible modeling records | 7,873 |
+| Active ratio assay records | 999 |
+| Inactive ratio assay records | 6,874 |
+| Active viability records | 287 |
+| Inactive viability records | 7,586 |
+
+Approximately 12.69% of the eligible records were classified as active in the antagonist ratio assay, indicating substantial class imbalance.
+
+#### Dataset Column Descriptions
+
+| Column | Description |
+|---|---|
+| DTXSID | EPA Distributed Structure-Searchable Toxicity substance identifier. |
+| PREFERRED NAME | Preferred chemical name in the source database. |
+| CASRN | Chemical Abstracts Service Registry Number. |
+| MOLECULAR FORMULA | Elemental composition of the chemical. |
+| MONOISOTOPIC MASS | Molecular mass calculated using the principal isotope of each element. |
+| SMILES | Text representation of molecular structure and atomic connectivity. |
+| Morgan_Fingerprint | Binary molecular fingerprint representing structural environments. |
+| TOXCAST ACTIVE | Number of ToxCast endpoints classified as active for a chemical. |
+| TOXCAST TOTAL | Total number of ToxCast endpoints with results for a chemical. |
+| % TOXCAST ACTIVE | Percentage of ToxCast endpoints classified as active. This is not percent receptor inhibition. |
+| HIT CALL | Activity classification for the corresponding assay endpoint. |
+| CONTINUOUS HIT CALL | Numerical score supporting the activity classification. |
+| TOP | Modeled response amplitude from concentration-response analysis. |
+| SCALED TOP | Modeled response scaled relative to the assay activity cutoff. |
+| AC50 | Estimated concentration producing 50% of the modeled maximal response. |
+| LOGAC50 | Base-10 logarithm of AC50. |
+
+The suffixes `BLA_Ratio` and `BLA_Viability` distinguish measurements associated with the antagonist reporter endpoint and the paired cell viability endpoint, respectively.
+
+AC50 estimates from inactive concentration-response curves should not be interpreted as confirmed biological potency or toxicity concentrations.
+
+### 6. Dataset Preparation and Molecular Representation
+
+Chemical structures were processed using RDKit. Valid SMILES representations were converted into canonical SMILES, and molecular fingerprints were generated using the following parameters:
+
+- Fingerprint type: Morgan fingerprint
+- Radius: 2
+- Fingerprint length: 2,048 bits
+- Representation: Binary
+- Chirality: Not included
+
+Molecular fingerprints were used as the sole input features for machine learning.
+
+Chemical identifiers, assay response measurements, viability outcomes, and ToxCast activity summaries were not used as model predictors.
+
+Additional dataset auditing examined:
+
+- Missing structural information
+- Repeated chemical identifiers
+- Duplicate canonical SMILES
+- Identical molecular fingerprints
+- Conflicting activity classifications
+- Different molecular structures producing identical fingerprints
+- Relationships between antagonist activity and cell viability
+
+Records with identical fingerprints were assigned to the same group during dataset splitting and cross-validation to reduce information leakage between training and evaluation datasets.
+
+### 7. Machine Learning Methodology
+
+Six classification approaches were evaluated:
+
+1. Majority Class Baseline
+2. Logistic Regression
+3. Random Forest
+4. Extra Trees
+5. Radial Basis Function Support Vector Machine (RBF SVM)
+6. XGBoost
+
+The eligible dataset was divided into development and holdout subsets using stratified group-based splitting.
+
+| Dataset | Total | Active | Inactive |
+|---|---:|---:|---:|
+| Development | 6,299 | 800 | 5,499 |
+| Holdout | 1,574 | 199 | 1,375 |
+| Total | 7,873 | 999 | 6,874 |
+
+Five-fold stratified group cross-validation was performed on the development dataset using a random seed of 42.
+
+Class weighting was used in the applicable classifiers to address class imbalance. Synthetic oversampling was not performed.
+
+Model performance was assessed using accuracy, balanced accuracy, precision, recall, specificity, F1-score, F2-score, ROC-AUC, average precision, and confusion matrices.
+
+### 8. Classifier Comparison
+
+Average precision was used as an important model comparison metric because of the substantial class imbalance.
+
+| Classifier | Mean Cross-Validation Average Precision |
+|---|---:|
+| RBF SVM | 0.4353 |
+| Extra Trees | 0.4307 |
+| Random Forest | 0.4277 |
+| XGBoost | 0.3831 |
+| Logistic Regression | 0.3323 |
+| Majority Class Baseline | 0.1270 |
+
+The RBF SVM achieved the highest mean cross-validation average precision and was selected for further decision threshold optimization.
+
+### 9. Decision Threshold Optimization
+
+The initial classification threshold produced a substantial number of false-negative predictions.
+
+Because the intended application was chemical screening, identifying potentially active chemicals was prioritized over maximizing overall classification accuracy.
+
+Decision threshold optimization was performed using pooled out-of-fold predictions from the development dataset. The F2-score was used because it places greater emphasis on recall than precision.
+
+The selected RBF SVM decision threshold was:
+
+`-0.5992929570030026`
+
+The revised threshold was selected using development predictions rather than holdout predictions. However, the holdout dataset had previously been evaluated using the original threshold and should not be considered a completely untouched external validation dataset.
+
+### 10. Final Model Performance
+
+The optimized RBF SVM was evaluated on the holdout dataset containing 1,574 chemical records.
+
+| Evaluation Metric | Original Threshold | Optimized Threshold |
+|---|---:|---:|
+| Accuracy | 0.8564 | 0.7008 |
+| Balanced Accuracy | 0.6750 | 0.7385 |
+| Precision | 0.4322 | 0.2679 |
+| Recall | 0.4322 | 0.7889 |
+| Specificity | 0.9178 | 0.6880 |
+| F1-score | 0.4322 | 0.4000 |
+| ROC-AUC | 0.8187 | 0.8187 |
+| Average Precision | 0.4155 | 0.4155 |
+
+#### Holdout Confusion Matrix Comparison
+
+| Classification Outcome | Original Threshold | Optimized Threshold |
+|---|---:|---:|
+| True Positives | 86 | 157 |
+| True Negatives | 1,262 | 946 |
+| False Positives | 113 | 429 |
+| False Negatives | 113 | 42 |
+
+Threshold optimization increased recall from 43.22% to 78.89%, allowing the model to identify 71 additional active chemical records while reducing false negatives from 113 to 42.
+
+This improvement came at the cost of increased false-positive predictions and reduced precision.
+
+The final model therefore represents a recall-oriented chemical screening approach rather than a definitive classification system.
+
+### 11. Chemical Screening Graphical User Interface
+
+A graphical user interface was developed using Python and Tkinter to demonstrate the practical application of the final trained model.
+
+The GUI allows users to:
+
+- Search for chemicals using a DTXSID or CAS Registry Number.
+- Retrieve experimentally measured antagonist and viability classifications when available in the local dataset.
+- Provide a molecular SMILES representation for chemicals without available measured results.
+- Generate Morgan fingerprints using the same parameters employed during model development.
+- Obtain a predicted antagonist activity classification.
+- View the model decision score.
+
+The GUI distinguishes experimentally measured results from machine learning predictions.
+
+The SVM decision score represents the model's classification score and should not be interpreted as a calibrated probability of antagonist activity.
+
+### 12. Environmental Candidate Chemical Screening
+
+A panel of 20 environmental candidate chemicals was evaluated using the final optimized RBF SVM model.
+
+The candidate screening process examined whether chemicals had matching records in the local assay dataset or identical fingerprints in the modeling dataset before generating predictions.
+
+Of the 20 candidate chemicals:
+
+- 18 were provisionally predicted to be active.
+- 2 were provisionally predicted to be inactive.
+
+The following five chemicals were provisionally prioritized for further investigation based on model scores and environmental relevance.
+
+| Chemical | SVM Decision Score |
+|---|---:|
+| 6PPD-Quinone | 0.276453 |
+| HFPO-DA | 0.121832 |
+| PFMBA | 0.085545 |
+| 9Cl-PF3ONS | 0.043015 |
+| Alachlor OA | -0.179394 |
+
+These candidates represent environmental contaminants and transformation products associated with areas such as tire-derived pollution, PFAS contamination, and agricultural chemical degradation.
+
+Candidate chemical identities, supplied molecular structures, and environmental evidence require additional independent verification. Absence from the local assay dataset does not establish that a chemical has never been experimentally tested elsewhere.
+
+The candidate predictions should therefore be interpreted as preliminary research prioritizations.
+
+### 13. Repository Organization
+
+All research files are located within the `Reseach_Estrogen Antagonist` directory.
+
+| File or Directory | Purpose |
+|---|---|
+| Master_BLA_8000(in) (1).csv | Original combined assay dataset |
+| Reseach_Estrogen Antagonist.py | Preliminary exploratory modeling |
+| Train_models_v2.py | Dataset preparation and molecular fingerprint generation |
+| Train_classifiers.py | Initial classifier training and evaluation |
+| Fix_PR_Curve.py | Correction of the initial precision-recall visualization |
+| Audit_Dataset_v3.py | Expanded dataset and molecular representation auditing |
+| Generate_CV_Confusion_Matrices_v3.py | Cross-validation confusion matrices |
+| Revisit_Classifiers_v3.py | Classifier reassessment and threshold optimization |
+| Evaluate_Final_Model_V3.py | Final model evaluation |
+| Chemical_Screening_GUI_v3.py | Chemical screening graphical user interface |
+| Screen_Candidate_Chemicals_v3.py..py | Environmental candidate screening |
+| Environmental_candidate_panel (2).xlsx | Environmental candidate input panel |
+| Results_v2/ | Initial analysis results and trained model |
+| Results_v3/ | Expanded auditing and final research results |
+| Results_v3/Final_Model/ | Final trained model, metadata, predictions, and evaluation figures |
+| Results_v3/Candidate_Screening/ | Candidate screening results and Excel workbook |
+| Results_v3/CV_Confusion_Matrices/ | Cross-validation confusion matrices |
+| Results_v3/GUI_Demonstration_PNG screeshots/ | GUI demonstration screenshots |
+
+The V2 results are retained to document the progression of the research. The V3 results represent the final analysis and should be used when interpreting the reported model performance.
+
+### 14. Software Requirements
+
+The project was developed using Python and the following package versions:
+
+| Package | Version |
+|---|---|
+| NumPy | 2.5.3 |
+| pandas | 3.0.6 |
+| Matplotlib | 3.11.1 |
+| scikit-learn | 1.9.1 |
+| RDKit | 2026.3.6 |
+| XGBoost | 3.4.1 |
+| joblib | 1.6.0 |
+| openpyxl | 3.1.5 |
+| requests | 2.34.2 |
+
+Required packages can be installed using:
+
+```bash
+python -m pip install numpy pandas matplotlib scikit-learn rdkit xgboost joblib openpyxl requests
+```
+
+Tkinter is also required for the graphical user interface. It is included with many standard Python installations.
+
+Matching the original package versions is recommended when loading the serialized trained model.
+
+### 15. How to Run the Project
+
+From the repository root, navigate to the research directory:
+
+```bash
+cd "Reseach_Estrogen Antagonist"
+```
+
+The intended analysis workflow is:
+
+```bash
+python Train_models_v2.py
+python Train_classifiers.py
+python Fix_PR_Curve.py
+python Audit_Dataset_v3.py
+python Generate_CV_Confusion_Matrices_v3.py
+python Revisit_Classifiers_v3.py
+python Evaluate_Final_Model_V3.py
+```
+
+To launch the chemical screening GUI:
+
+```bash
+python Chemical_Screening_GUI_v3.py
+```
+
+To perform environmental candidate screening:
+
+```bash
+python Screen_Candidate_Chemicals_v3.py..py
+```
+
+The trained final model and its associated metadata are included in the repository. Retraining is not intended to be necessary for demonstrating the GUI.
+
+Although the scripts and generated results are provided, complete end-to-end reproducibility on an independent computer has not yet been verified.
+
+### 16. Research Limitations
+
+- The dataset exhibited substantial class imbalance.
+- Molecular fingerprints do not capture all aspects of chemical structure and biological activity.
+- Different chemical structures may produce identical fingerprints.
+- Conflicting experimental classifications were present within some molecular representation groups.
+- Fingerprint-based grouping reduces identical-representation leakage but does not establish scaffold-level generalization.
+- Antagonist assay activity may be influenced by cytotoxicity or assay interference.
+- Increased recall resulted in a higher number of false-positive predictions.
+- SVM decision scores are not calibrated probabilities.
+- Candidate chemical identities and environmental relevance require further independent verification.
+- Experimental validation is necessary before interpreting predictions as confirmed estrogen receptor antagonism or adverse health effects.
+
+### 17. Conclusion
+
+This project demonstrated that molecular structural fingerprints can provide useful information for predicting ERα BLA antagonist assay activity.
+
+Among the evaluated classifiers, the RBF SVM achieved the highest mean cross-validation average precision. Decision threshold optimization improved holdout recall from 43.22% to 78.89%, substantially reducing the number of missed active chemicals.
+
+The final model and graphical user interface demonstrate how machine learning can support chemical screening and environmental research prioritization.
+
+Rather than replacing experimental assays, this approach provides a computational method for identifying chemicals that may warrant additional biological and toxicological investigation.
+
+
 ## Chapter 16: California Housing Price Prediction
 ## Interactive app
 https://cobberlearnchemprojects-agwcsmtkaqhcbe8vkdur5u.streamlit.app/ 
