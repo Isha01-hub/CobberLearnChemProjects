@@ -35,19 +35,18 @@ With two clusters, lithium and sodium grouped together, while the other four alk
 
 
 ##### RESEARCH PROJECT: ESTROGEN_ANTAGONIST ######
-## RESEARCH PROJECT: ESTROGEN RECEPTOR ALPHA ANTAGONIST ACTIVITY
+**RESEARCH PROJECT: ESTROGEN RECEPTOR ALPHA ANTAGONIST ACTIVITY**
 
-### Can Molecular Structure Guide Chemical Screening of Endocrine Disruptors? Predicting Estrogen Receptor Alpha Antagonist Activity Using Machine Learning Models
+ **Can Molecular Structure Guide Chemical Screening of Endocrine Disruptors? Predicting Estrogen Receptor Alpha Antagonist Activity Using Machine Learning Models**
 
-### 1. Research Overview
-
+ ****1. Research Overview**
 The objective of this research project was to investigate whether molecular structural information could be used to predict chemical activity in the Tox21 estrogen receptor alpha (ERα) beta-lactamase (BLA) antagonist assay using machine learning.
 
 The project involved dataset preparation, molecular fingerprint generation, chemical representation auditing, classifier comparison, cross-validation, decision threshold optimization, holdout evaluation, and the development of a graphical user interface (GUI) for chemical screening.
 
 The final model was designed as a prioritization tool to identify chemicals that may warrant further experimental investigation rather than as a replacement for laboratory testing.
 
-### 2. Explain the BLA Assay Mechanism
+**2. Explain the BLA Assay Mechanism**
 
 BLA stands for beta-lactamase, an enzyme used as a reporter to measure estrogen receptor activity. The ERα BLA assay uses genetically modified HEK293 cells containing the estrogen receptor ligand-binding domain attached to a GAL4 DNA-binding domain. Activation of this system stimulates the expression of a beta-lactamase reporter gene.
 
@@ -57,7 +56,7 @@ In antagonist mode, cells are exposed to estrogen and a test chemical. Chemicals
 
 A paired cell viability assay helps identify chemicals for which reduced reporter activity may be associated with cytotoxicity rather than receptor-specific antagonism.
 
-### 3. What Part of the Pathway Does an Active Molecule Disrupt?
+**3. What Part of the Pathway Does an Active Molecule Disrupt?**
 
 The intended biological endpoint is interference with estrogen receptor activation and subsequent gene transcription. A receptor antagonist may interact with the ligand-binding domain and prevent estrogen from fully activating the receptor.
 
@@ -67,7 +66,7 @@ In this project, activity in the BLA ratio assay was used as the prediction targ
 
 Viability information was not included as a predictor because the objective was to predict assay activity using molecular structure alone.
 
-### 4. How Does the Assay Apply to Women's Health?
+**4. How Does the Assay Apply to Women's Health?**
 
 Estrogen signaling plays an important role in reproductive development, fertility, pregnancy, bone health, and hormone-responsive tissues.
 
@@ -77,7 +76,7 @@ Estrogen receptor antagonism is also relevant to breast cancer research. Certain
 
 However, activity in this assay alone does not demonstrate adverse human health effects, clinical effectiveness, or therapeutic safety. Additional mechanistic, toxicological, and exposure-related studies are necessary.
 
-### 5. Dataset Description
+**5. Dataset Description**
 
 The dataset was obtained from the EPA CompTox chemical data resources and contained paired ERα BLA antagonist ratio and cell viability assay information.
 
@@ -120,7 +119,7 @@ The suffixes `BLA_Ratio` and `BLA_Viability` distinguish measurements associated
 
 AC50 estimates from inactive concentration-response curves should not be interpreted as confirmed biological potency or toxicity concentrations.
 
-### 6. Dataset Preparation and Molecular Representation
+**6. Dataset Preparation and Molecular Representation**
 
 Chemical structures were processed using RDKit. Valid SMILES representations were converted into canonical SMILES, and molecular fingerprints were generated using the following parameters:
 
@@ -146,7 +145,7 @@ Additional dataset auditing examined:
 
 Records with identical fingerprints were assigned to the same group during dataset splitting and cross-validation to reduce information leakage between training and evaluation datasets.
 
-### 7. Machine Learning Methodology
+**7. Machine Learning Methodology**
 
 Six classification approaches were evaluated:
 
@@ -171,7 +170,7 @@ Class weighting was used in the applicable classifiers to address class imbalanc
 
 Model performance was assessed using accuracy, balanced accuracy, precision, recall, specificity, F1-score, F2-score, ROC-AUC, average precision, and confusion matrices.
 
-### 8. Classifier Comparison
+**8. Classifier Comparison**
 
 Average precision was used as an important model comparison metric because of the substantial class imbalance.
 
@@ -186,8 +185,7 @@ Average precision was used as an important model comparison metric because of th
 
 The RBF SVM achieved the highest mean cross-validation average precision and was selected for further decision threshold optimization.
 
-### 9. Decision Threshold Optimization
-
+**9. Decision Threshold Optimization**
 The initial classification threshold produced a substantial number of false-negative predictions.
 
 Because the intended application was chemical screening, identifying potentially active chemicals was prioritized over maximizing overall classification accuracy.
@@ -230,7 +228,7 @@ This improvement came at the cost of increased false-positive predictions and re
 
 The final model therefore represents a recall-oriented chemical screening approach rather than a definitive classification system.
 
-### 11. Chemical Screening Graphical User Interface
+**11. Chemical Screening Graphical User Interface**
 
 A graphical user interface was developed using Python and Tkinter to demonstrate the practical application of the final trained model.
 
@@ -247,7 +245,7 @@ The GUI distinguishes experimentally measured results from machine learning pred
 
 The SVM decision score represents the model's classification score and should not be interpreted as a calibrated probability of antagonist activity.
 
-### 12. Environmental Candidate Chemical Screening
+**12. Environmental Candidate Chemical Screening**
 
 A panel of 20 environmental candidate chemicals was evaluated using the final optimized RBF SVM model.
 
@@ -274,7 +272,7 @@ Candidate chemical identities, supplied molecular structures, and environmental 
 
 The candidate predictions should therefore be interpreted as preliminary research prioritizations.
 
-### 13. Repository Organization
+**13. Repository Organization**
 
 All research files are located within the `Reseach_Estrogen Antagonist` directory.
 
@@ -301,7 +299,7 @@ All research files are located within the `Reseach_Estrogen Antagonist` director
 
 The V2 results are retained to document the progression of the research. The V3 results represent the final analysis and should be used when interpreting the reported model performance.
 
-### 14. Software Requirements
+**14. Software Requirements**
 
 The project was developed using Python and the following package versions:
 
@@ -327,7 +325,7 @@ Tkinter is also required for the graphical user interface. It is included with m
 
 Matching the original package versions is recommended when loading the serialized trained model.
 
-### 15. How to Run the Project
+**15. How to Run the Project**
 
 From the repository root, navigate to the research directory:
 
@@ -363,7 +361,7 @@ The trained final model and its associated metadata are included in the reposito
 
 Although the scripts and generated results are provided, complete end-to-end reproducibility on an independent computer has not yet been verified.
 
-### 16. Research Limitations
+**16. Research Limitations**
 
 - The dataset exhibited substantial class imbalance.
 - Molecular fingerprints do not capture all aspects of chemical structure and biological activity.
@@ -376,7 +374,7 @@ Although the scripts and generated results are provided, complete end-to-end rep
 - Candidate chemical identities and environmental relevance require further independent verification.
 - Experimental validation is necessary before interpreting predictions as confirmed estrogen receptor antagonism or adverse health effects.
 
-### 17. Conclusion
+**17. Conclusion**
 
 This project demonstrated that molecular structural fingerprints can provide useful information for predicting ERα BLA antagonist assay activity.
 
