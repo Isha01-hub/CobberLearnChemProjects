@@ -51,6 +51,16 @@ This concept is particularly relevant to molecular structure recognition and med
 ### Python Code
 [Convolution.py](Chapter%2014%20-%20Convolution/Convolution.py)
 
+## Chapter 15 – Reinforcement Learning and Q-Learning
+In this chapter, I implemented a Q-learning algorithm using the FrozenLake environment to understand how an agent learns through trial and error. The environment consisted of 16 states and four possible actions. Initially, all the Q-values were set to zero, and the agent gradually learned which actions were more rewarding by updating its Q-table using the Bellman equation.
+The agent was trained for 30,000 episodes and tested on 100 episodes without exploration, achieving a success rate of 62%. The learning curve showed that the average reward increased from nearly zero to approximately 0.5 and remained relatively stable after around 11,000 episodes.
+Through this exercise, I learned how exploration, exploitation, rewards, and previous experiences influence an agent's decision-making process. I also understood that learning does not necessarily guarantee success every time, especially in an environment where the outcome of an action is uncertain. Further training and hyperparameter optimization could potentially improve the success rate.
+**Files:**
+- `QLearning.py` – Q-learning implementation and policy evaluation.
+- `QLearning_Progress.png` – Visualization of learning progress.
+- `trained_q_table.npy` – Saved Q-table for future use.
+**Learning Progress:**
+![Q-Learning Progress](Chapter%2015%20-%20QLearning/QLearning_Progress.png)
 
 ## RESEARCH PROJECT: ESTROGEN_ANTAGONIST 
 **RESEARCH PROJECT: ESTROGEN RECEPTOR ALPHA ANTAGONIST ACTIVITY**
