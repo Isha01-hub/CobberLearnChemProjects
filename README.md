@@ -512,3 +512,34 @@ VGG16 identifies patterns such as edges, textures, shapes, and more complex visu
 One limitation of the pretrained model is that it can only predict classes from its training categories. Image quality, lighting, background, and unfamiliar objects can affect its predictions. A high confidence score also does not necessarily guarantee a correct classification.
 Image classification could be applied in chemistry to analyze microscopy images, identify particles, classify materials, and assist with quality control. However, automated predictions should be validated before being used in scientific decisions. Training data bias, incorrect classifications, transparency, and human oversight are important ethical considerations.
 This activity helped me understand how CNNs transform raw pixel data into meaningful predictions and why confidence thresholds are important when interpreting automated classifications.
+
+## Chapter 20 - StructureComparison
+
+In this chapter, I compared the experimentally determined structure of the insulin A-chain (PDB ID: 1TRZ) with its AlphaFold-predicted structure generated using ColabFold.
+
+I used Biopython to load the PDB files, verify matching protein sequences, align the structures using corresponding alpha-carbon atoms, and calculate the root mean square deviation (RMSD).
+
+The structural comparison produced an RMSD of approximately 0.686 Å, indicating excellent agreement between the experimental and predicted structures. The mean per-residue distance was 0.5822 Å, with the largest structural difference occurring at residue 8, where the distance was 1.5299 Å.
+
+I also analyzed AlphaFold's per-residue pLDDT confidence scores. The maximum confidence score was 97.75, while residue 8 had a confidence score of 96.56 despite having the largest structural difference.
+
+For the extension, I investigated the correlation between pLDDT confidence scores and per-residue structural distances. The Pearson correlation coefficient was −0.1296, indicating a weak negative relationship.
+
+The experimental and predicted structures were visualized using a 3D backbone overlay, with the experimental structure in blue and the AlphaFold prediction in red. I also generated a PyMOL script and an interactive NGLView HTML visualization.
+
+This activity helped me understand AlphaFold's ability to predict protein structures accurately and the importance of experimental validation. High prediction confidence does not necessarily guarantee exact structural agreement.
+
+The highest-ranked unrelaxed AlphaFold prediction was used instead of the relaxed prediction specified in the workbook.
+**Files:**
+- [Python code](Chapter%2020_StructureComparison/StructureComparison.py)
+- [Experimental structure](Chapter%2020_StructureComparison/1TRZ_chain_A_cleaned.pdb)
+- [Numerical results](Chapter%2020_StructureComparison/StructureComparison_Results.txt)
+- [Residue analysis](Chapter%2020_StructureComparison/Residue_Analysis.csv)
+- [Residue distances](Chapter%2020_StructureComparison/Residue_Distances.png)
+- [AlphaFold confidence](Chapter%2020_StructureComparison/AlphaFold_Confidence.png)
+- [Confidence correlation](Chapter%2020_StructureComparison/Confidence_Correlation.png)
+- [3D structure overlay](Chapter%2020_StructureComparison/Structure_Overlay.png)
+- [Aligned experimental structure](Chapter%2020_StructureComparison/Experimental_Aligned.pdb)
+- [Aligned AlphaFold structure](Chapter%2020_StructureComparison/AlphaFold_Aligned.pdb)
+- [PyMOL script](Chapter%2020_StructureComparison/visualize_alignment.pml)
+- [Interactive HTML visualization](Chapter%2020_StructureComparison/Structure_Visualization.html)
