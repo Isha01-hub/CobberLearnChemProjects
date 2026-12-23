@@ -42,7 +42,16 @@ The loss landscape helped me visualize how different combinations of slope and i
 - [Noisy data plot](GradientDescent/Noisy_Data.png)
 - [Linear regression plot](GradientDescent/Regression_Fit.png)
 - [Loss landscape](GradientDescent/Loss_Landscape.png)
-  
+
+## Chapter 12 - Weasel
+In this chapter, I implemented an evolutionary algorithm inspired by Richard Dawkins' Weasel Program. I started with a random string and used a mutation rate of 5% to generate 100 offspring per generation. The fitness function compared each string with the target phrase, and the best-performing offspring was selected if it improved upon the parent.
+The initial fitness was 1/28, and the algorithm reached a perfect fitness score of 28/28 after 63 generations. The fitness graph showed faster improvement during the initial generations and slower improvement as the string approached the target phrase.
+This activity helped me understand how mutation and selection work together to improve a solution over multiple generations.
+**Files:**
+- [Python code](Weasel/Weasel.py)
+- [Evolution output](Weasel/Evolution_Output.txt)
+- [Fitness evolution plot](Weasel/Fitness_Evolution.png)
+
 ## Chapter 13: Artificial Neural Networks (ANNs)
 In this chapter, I explored how artificial neural networks can be used to predict the boiling points of alkanes. I compared linear regression with an artificial neural network to understand how different models learn relationships between input variables and boiling points.
 ### Activities Completed
