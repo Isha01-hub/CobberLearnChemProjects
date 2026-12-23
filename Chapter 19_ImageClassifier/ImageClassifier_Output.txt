@@ -1,0 +1,10 @@
+Chapter 19 - Image Classifier
+
+1. golden retriever: 65.52%
+2. Brittany spaniel: 11.79%
+3. Irish setter: 7.68%
+4. tennis ball: 4.69%
+5. Border collie: 3.00%
+
+Threshold: 70.0%
+Decision: Prediction below threshold
