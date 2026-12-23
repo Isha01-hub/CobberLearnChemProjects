@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>nglview-embed</title>
+</head>
+<body>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.0/jquery-ui.css">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+
+
+<!-- Load require.js. Delete this if your page already loads require.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js" crossorigin="anonymous"></script>
+
+<script type="application/vnd.jupyter.widget-state+json">
+{
+  "version_major": 2,
+  "version_minor": 0,
+  "state": {
+    "5756d0f59e3a4486a1741e1f96d3cc46": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "b1d250a488904a38ab84622bf3a9bb7f": {
+      "model_name": "ColormakerRegistryModel",
+      "model_module": "nglview-js-widgets",
+      "model_module_version": "4.0",
+      "state": {
+        "_dom_classes": [],
+        "_msg_ar": [],
+        "_msg_q": [],
+        "layout": "IPY_MODEL_5756d0f59e3a4486a1741e1f96d3cc46"
+      }
+    },
+    "70835b06a5bb4f9d817f884d4c51697d": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "f3317d30584542d19757900065021827": {
+      "model_name": "NGLModel",
+      "model_module": "nglview-js-widgets",
+      "model_module_version": "4.0",
+      "state": {
+        "_camera_orientation": [],
+        "_dom_classes": [],
+        "_ibtn_fullscreen": "IPY_MODEL_f1f0c29ebd8f49aaacc8bc2d2419ab13",
+        "_igui": null,
+        "_iplayer": "IPY_MODEL_1fac7440cc92456e9c45a87998ce4aac",
+        "_ngl_color_dict": {},
+        "_ngl_coordinate_resource": {},
+        "_ngl_full_stage_parameters": {},
+        "_ngl_msg_archive": [
+          {
+            "target": "Stage",
+            "type": "call_method",
+            "methodName": "loadFile",
+            "reconstruc_color_scheme": false,
+            "args": [
+              {
+                "type": "blob",
+                "data": "ATOM      1  N   GLY A   1      -0.959  20.540 -13.302  1.00 34.83           N  \nATOM      2  CA  GLY A   1      -0.916  20.008 -11.944  1.00 32.41           C  \nATOM      3  C   GLY A   1       0.057  18.832 -11.817  1.00 31.30           C  \nATOM      4  O   GLY A   1       0.831  18.453 -12.730  1.00 29.55           O  \nATOM      5  N   ILE A   2      -0.009  18.266 -10.626  1.00 30.06           N  \nATOM      6  CA  ILE A   2       0.908  17.139 -10.268  1.00 30.94           C  \nATOM      7  C   ILE A   2       0.792  15.905 -11.121  1.00 31.01           C  \nATOM      8  O   ILE A   2       1.829  15.294 -11.327  1.00 30.65           O  \nATOM      9  CB  ILE A   2       0.685  16.819  -8.753  1.00 30.38           C  \nATOM     10  CG1 ILE A   2       1.797  15.907  -8.190  1.00 30.56           C  \nATOM     11  CG2 ILE A   2      -0.744  16.225  -8.431  1.00 30.84           C  \nATOM     12  CD1 ILE A   2       1.976  16.014  -6.625  1.00 28.71           C  \nATOM     13  N   VAL A   3      -0.396  15.572 -11.595  1.00 33.79           N  \nATOM     14  CA  VAL A   3      -0.626  14.386 -12.428  1.00 33.62           C  \nATOM     15  C   VAL A   3       0.165  14.468 -13.731  1.00 35.14           C  \nATOM     16  O   VAL A   3       0.826  13.529 -14.141  1.00 35.79           O  \nATOM     17  CB  VAL A   3      -2.128  14.109 -12.669  1.00 33.03           C  \nATOM     18  CG1 VAL A   3      -2.259  13.012 -13.731  1.00 32.85           C  \nATOM     19  CG2 VAL A   3      -2.816  13.837 -11.346  1.00 33.02           C  \nATOM     20  N   GLU A   4      -0.022  15.642 -14.344  1.00 36.19           N  \nATOM     21  CA  GLU A   4       0.679  15.912 -15.615  1.00 38.87           C  \nATOM     22  C   GLU A   4       2.158  15.825 -15.384  1.00 37.44           C  \nATOM     23  O   GLU A   4       2.866  15.111 -16.138  1.00 37.84           O  \nATOM     24  CB  GLU A   4       0.201  17.257 -16.182  1.00 41.95           C  \nATOM     25  CG  GLU A   4      -1.297  17.494 -16.096  1.00 45.96           C  \nATOM     26  CD  GLU A   4      -2.186  17.587 -14.916  1.00 48.93           C  \nATOM     27  OE1 GLU A   4      -2.034  18.298 -13.920  1.00 51.06           O  \nATOM     28  OE2 GLU A   4      -3.245  16.872 -14.995  1.00 50.17           O  \nATOM     29  N   GLN A   5       2.694  16.445 -14.348  1.00 37.88           N  \nATOM     30  CA  GLN A   5       4.110  16.436 -14.050  1.00 37.58           C  \nATOM     31  C   GLN A   5       4.719  15.114 -13.499  1.00 36.19           C  \nATOM     32  O   GLN A   5       5.825  14.911 -14.036  1.00 37.45           O  \nATOM     33  CB  GLN A   5       4.602  17.465 -13.012  1.00 37.75           C  \nATOM     34  CG  GLN A   5       4.253  18.918 -13.362  1.00 41.14           C  \nATOM     35  CD  GLN A   5       5.275  19.783 -12.651  1.00 42.71           C  \nATOM     36  OE1 GLN A   5       5.198  20.082 -11.452  1.00 44.62           O  \nATOM     37  NE2 GLN A   5       6.285  20.073 -13.476  1.00 44.49           N  \nATOM     38  N   CYS A   6       4.023  14.490 -12.570  1.00 34.24           N  \nATOM     39  CA  CYS A   6       4.613  13.291 -11.933  1.00 32.92           C  \nATOM     40  C   CYS A   6       4.067  11.919 -12.291  1.00 31.56           C  \nATOM     41  O   CYS A   6       4.690  10.935 -11.910  1.00 28.38           O  \nATOM     42  CB  CYS A   6       4.573  13.521 -10.404  1.00 33.33           C  \nATOM     43  SG  CYS A   6       5.339  14.979  -9.714  1.00 36.34           S  \nATOM     44  N   CYS A   7       2.936  11.895 -12.897  1.00 30.72           N  \nATOM     45  CA  CYS A   7       2.263  10.693 -13.346  1.00 32.27           C  \nATOM     46  C   CYS A   7       2.480  10.499 -14.858  1.00 34.89           C  \nATOM     47  O   CYS A   7       3.019   9.470 -15.319  1.00 33.55           O  \nATOM     48  CB  CYS A   7       0.780  10.655 -12.951  1.00 32.93           C  \nATOM     49  SG  CYS A   7       0.032   9.146 -13.579  1.00 33.34           S  \nATOM     50  N   THR A   8       2.048  11.486 -15.591  1.00 36.07           N  \nATOM     51  CA  THR A   8       2.184  11.485 -17.082  1.00 39.16           C  \nATOM     52  C   THR A   8       3.657  11.477 -17.421  1.00 37.65           C  \nATOM     53  O   THR A   8       4.016  10.573 -18.201  1.00 39.88           O  \nATOM     54  CB  THR A   8       1.239  12.623 -17.614  1.00 40.20           C  \nATOM     55  OG1 THR A   8      -0.068  12.110 -17.238  1.00 42.68           O  \nATOM     56  CG2 THR A   8       1.291  12.958 -19.081  1.00 40.87           C  \nATOM     57  N   SER A   9       4.476  12.328 -16.874  1.00 35.94           N  \nATOM     58  CA  SER A   9       5.912  12.525 -16.993  1.00 36.76           C  \nATOM     59  C   SER A   9       6.579  12.011 -15.700  1.00 36.13           C  \nATOM     60  O   SER A   9       5.885  11.416 -14.856  1.00 36.11           O  \nATOM     61  CB  SER A   9       6.348  13.975 -17.114  1.00 38.44           C  \nATOM     62  OG  SER A   9       5.516  14.923 -17.736  1.00 40.36           O  \nATOM     63  N   ILE A  10       7.856  12.278 -15.530  1.00 35.02           N  \nATOM     64  CA  ILE A  10       8.576  11.901 -14.314  1.00 32.74           C  \nATOM     65  C   ILE A  10       9.106  13.136 -13.619  1.00 34.74           C  \nATOM     66  O   ILE A  10       9.669  14.051 -14.265  1.00 35.64           O  \nATOM     67  CB  ILE A  10       9.731  10.880 -14.513  1.00 31.63           C  \nATOM     68  CG1 ILE A  10       9.160   9.715 -15.300  1.00 32.57           C  \nATOM     69  CG2 ILE A  10      10.337  10.613 -13.111  1.00 30.64           C  \nATOM     70  CD1 ILE A  10      10.037   8.452 -15.409  1.00 35.23           C  \nATOM     71  N   CYS A  11       8.929  13.150 -12.333  1.00 35.69           N  \nATOM     72  CA  CYS A  11       9.291  14.128 -11.354  1.00 36.51           C  \nATOM     73  C   CYS A  11      10.464  13.782 -10.450  1.00 36.12           C  \nATOM     74  O   CYS A  11      10.506  12.715  -9.849  1.00 37.01           O  \nATOM     75  CB  CYS A  11       8.156  14.305 -10.292  1.00 37.63           C  \nATOM     76  SG  CYS A  11       6.939  15.512 -10.795  1.00 41.85           S  \nATOM     77  N   SER A  12      11.335  14.762 -10.305  1.00 34.45           N  \nATOM     78  CA  SER A  12      12.489  14.619  -9.421  1.00 34.29           C  \nATOM     79  C   SER A  12      11.944  14.901  -8.016  1.00 32.94           C  \nATOM     80  O   SER A  12      10.803  15.391  -7.883  1.00 31.09           O  \nATOM     81  CB  SER A  12      13.595  15.644  -9.739  1.00 34.57           C  \nATOM     82  OG  SER A  12      13.195  16.930  -9.252  1.00 37.31           O  \nATOM     83  N   LEU A  13      12.734  14.648  -7.005  1.00 32.47           N  \nATOM     84  CA  LEU A  13      12.305  14.934  -5.645  1.00 33.89           C  \nATOM     85  C   LEU A  13      11.953  16.417  -5.479  1.00 35.04           C  \nATOM     86  O   LEU A  13      10.996  16.715  -4.756  1.00 34.84           O  \nATOM     87  CB  LEU A  13      13.442  14.446  -4.746  1.00 31.96           C  \nATOM     88  CG  LEU A  13      13.421  14.872  -3.303  1.00 33.48           C  \nATOM     89  CD1 LEU A  13      12.165  14.263  -2.709  1.00 33.03           C  \nATOM     90  CD2 LEU A  13      14.651  14.327  -2.576  1.00 34.28           C  \nATOM     91  N   TYR A  14      12.741  17.258  -6.117  1.00 35.51           N  \nATOM     92  CA  TYR A  14      12.584  18.707  -6.017  1.00 36.68           C  \nATOM     93  C   TYR A  14      11.287  19.207  -6.591  1.00 35.25           C  \nATOM     94  O   TYR A  14      10.706  20.161  -6.042  1.00 36.09           O  \nATOM     95  CB  TYR A  14      13.954  19.338  -6.420  1.00 39.57           C  \nATOM     96  CG  TYR A  14      14.927  18.800  -5.357  1.00 43.01           C  \nATOM     97  CD1 TYR A  14      14.690  19.061  -4.001  1.00 44.96           C  \nATOM     98  CD2 TYR A  14      16.047  18.038  -5.670  1.00 45.21           C  \nATOM     99  CE1 TYR A  14      15.520  18.573  -3.001  1.00 46.31           C  \nATOM    100  CE2 TYR A  14      16.909  17.554  -4.683  1.00 46.56           C  \nATOM    101  CZ  TYR A  14      16.649  17.822  -3.351  1.00 47.04           C  \nATOM    102  OH  TYR A  14      17.501  17.338  -2.367  1.00 47.92           O  \nATOM    103  N   GLN A  15      10.760  18.586  -7.589  1.00 34.97           N  \nATOM    104  CA  GLN A  15       9.470  18.904  -8.229  1.00 33.56           C  \nATOM    105  C   GLN A  15       8.314  18.392  -7.365  1.00 32.79           C  \nATOM    106  O   GLN A  15       7.169  18.880  -7.473  1.00 32.75           O  \nATOM    107  CB  GLN A  15       9.337  18.329  -9.642  1.00 34.60           C  \nATOM    108  CG  GLN A  15      10.040  19.101 -10.742  1.00 36.70           C  \nATOM    109  CD  GLN A  15      10.156  18.341 -12.022  1.00 37.77           C  \nATOM    110  OE1 GLN A  15       9.824  18.799 -13.122  1.00 40.78           O  \nATOM    111  NE2 GLN A  15      10.635  17.102 -12.002  1.00 36.46           N  \nATOM    112  N   LEU A  16       8.571  17.385  -6.537  1.00 31.36           N  \nATOM    113  CA  LEU A  16       7.499  16.806  -5.690  1.00 29.78           C  \nATOM    114  C   LEU A  16       7.221  17.695  -4.503  1.00 27.61           C  \nATOM    115  O   LEU A  16       6.136  17.954  -3.976  1.00 26.34           O  \nATOM    116  CB  LEU A  16       7.971  15.378  -5.389  1.00 30.36           C  \nATOM    117  CG  LEU A  16       7.118  14.179  -5.145  1.00 31.40           C  \nATOM    118  CD1 LEU A  16       5.877  14.056  -6.037  1.00 31.45           C  \nATOM    119  CD2 LEU A  16       8.092  12.973  -5.312  1.00 30.86           C  \nATOM    120  N   GLU A  17       8.300  18.296  -3.992  1.00 26.53           N  \nATOM    121  CA  GLU A  17       8.320  19.213  -2.841  1.00 28.65           C  \nATOM    122  C   GLU A  17       7.520  20.482  -3.208  1.00 27.16           C  \nATOM    123  O   GLU A  17       7.080  21.073  -2.244  1.00 26.88           O  \nATOM    124  CB  GLU A  17       9.733  19.607  -2.419  1.00 32.80           C  \nATOM    125  CG  GLU A  17      10.417  18.375  -1.806  1.00 35.93           C  \nATOM    126  CD  GLU A  17      11.562  18.809  -0.912  1.00 39.29           C  \nATOM    127  OE1 GLU A  17      11.324  19.150   0.236  1.00 39.62           O  \nATOM    128  OE2 GLU A  17      12.611  18.733  -1.569  1.00 40.02           O  \nATOM    129  N   ASN A  18       7.307  20.780  -4.444  1.00 27.04           N  \nATOM    130  CA  ASN A  18       6.467  21.963  -4.737  1.00 28.69           C  \nATOM    131  C   ASN A  18       5.038  21.721  -4.263  1.00 27.78           C  \nATOM    132  O   ASN A  18       4.225  22.654  -4.210  1.00 25.53           O  \nATOM    133  CB  ASN A  18       6.476  22.067  -6.263  1.00 29.15           C  \nATOM    134  CG  ASN A  18       7.791  22.775  -6.663  1.00 32.10           C  \nATOM    135  OD1 ASN A  18       8.098  22.497  -7.820  1.00 34.25           O  \nATOM    136  ND2 ASN A  18       8.332  23.515  -5.707  1.00 32.45           N  \nATOM    137  N   TYR A  19       4.642  20.465  -4.005  1.00 26.74           N  \nATOM    138  CA  TYR A  19       3.272  20.198  -3.546  1.00 25.94           C  \nATOM    139  C   TYR A  19       3.165  20.037  -2.073  1.00 24.53           C  \nATOM    140  O   TYR A  19       2.073  19.687  -1.528  1.00 29.14           O  \nATOM    141  CB  TYR A  19       2.636  19.035  -4.401  1.00 24.75           C  \nATOM    142  CG  TYR A  19       2.712  19.300  -5.884  1.00 24.20           C  \nATOM    143  CD1 TYR A  19       1.713  20.131  -6.485  1.00 27.34           C  \nATOM    144  CD2 TYR A  19       3.766  18.823  -6.673  1.00 26.79           C  \nATOM    145  CE1 TYR A  19       1.826  20.411  -7.838  1.00 27.55           C  \nATOM    146  CE2 TYR A  19       3.807  19.094  -8.045  1.00 27.26           C  \nATOM    147  CZ  TYR A  19       2.824  19.887  -8.611  1.00 28.22           C  \nATOM    148  OH  TYR A  19       2.903  20.158  -9.937  1.00 28.73           O  \nATOM    149  N   CYS A  20       4.250  20.331  -1.336  1.00 27.62           N  \nATOM    150  CA  CYS A  20       4.194  20.265   0.137  1.00 27.07           C  \nATOM    151  C   CYS A  20       3.511  21.582   0.588  1.00 29.15           C  \nATOM    152  O   CYS A  20       3.449  22.524  -0.215  1.00 32.61           O  \nATOM    153  CB  CYS A  20       5.547  20.151   0.773  1.00 25.04           C  \nATOM    154  SG  CYS A  20       6.377  18.693   0.235  1.00 26.78           S  \nATOM    155  N   ASN A  21       3.120  21.590   1.837  1.00 31.81           N  \nATOM    156  CA  ASN A  21       2.486  22.778   2.447  1.00 36.39           C  \nATOM    157  C   ASN A  21       3.585  23.637   3.116  1.00 39.14           C  \nATOM    158  O   ASN A  21       4.773  23.378   2.845  1.00 40.52           O  \nATOM    159  CB  ASN A  21       1.390  22.557   3.445  1.00 36.52           C  \nATOM    160  CG  ASN A  21       0.118  21.825   3.139  1.00 36.74           C  \nATOM    161  OD1 ASN A  21      -0.583  21.916   2.121  1.00 37.65           O  \nATOM    162  ND2 ASN A  21      -0.268  21.064   4.161  1.00 37.49           N  \nATOM    163  OXT ASN A  21       3.120  24.493   3.890  1.00 42.96           O  \nTER     164      ASN A  21                                                       \nEND   \n",
+                "binary": false
+              }
+            ],
+            "kwargs": {
+              "defaultRepresentation": true,
+              "ext": "pdb"
+            }
+          },
+          {
+            "target": "Stage",
+            "type": "call_method",
+            "methodName": "loadFile",
+            "reconstruc_color_scheme": false,
+            "args": [
+              {
+                "type": "blob",
+                "data": "ATOM      1  N   GLY A   1      -1.381  20.387 -12.569  1.00 91.62           N  \nATOM      2  CA  GLY A   1      -1.397  19.755 -11.259  1.00 91.62           C  \nATOM      3  C   GLY A   1      -0.397  18.622 -11.132  1.00 91.62           C  \nATOM      4  O   GLY A   1       0.300  18.291 -12.094  1.00 91.62           O  \nATOM      5  N   ILE A   2      -0.070  18.223  -9.898  1.00 95.75           N  \nATOM      6  CA  ILE A   2       0.976  17.224  -9.707  1.00 95.75           C  \nATOM      7  C   ILE A   2       0.743  16.048 -10.652  1.00 95.75           C  \nATOM      8  CB  ILE A   2       1.028  16.733  -8.243  1.00 95.75           C  \nATOM      9  O   ILE A   2       1.695  15.481 -11.195  1.00 95.75           O  \nATOM     10  CG1 ILE A   2       2.248  15.830  -8.026  1.00 95.75           C  \nATOM     11  CG2 ILE A   2      -0.267  16.005  -7.871  1.00 95.75           C  \nATOM     12  CD1 ILE A   2       2.514  15.489  -6.566  1.00 95.75           C  \nATOM     13  N   VAL A   3      -0.426  15.692 -11.035  1.00 96.06           N  \nATOM     14  CA  VAL A   3      -0.726  14.565 -11.912  1.00 96.06           C  \nATOM     15  C   VAL A   3      -0.266  14.878 -13.333  1.00 96.06           C  \nATOM     16  CB  VAL A   3      -2.233  14.223 -11.902  1.00 96.06           C  \nATOM     17  O   VAL A   3       0.361  14.042 -13.989  1.00 96.06           O  \nATOM     18  CG1 VAL A   3      -2.561  13.199 -12.987  1.00 96.06           C  \nATOM     19  CG2 VAL A   3      -2.652  13.702 -10.528  1.00 96.06           C  \nATOM     20  N   GLU A   4      -0.678  16.025 -13.882  1.00 95.00           N  \nATOM     21  CA  GLU A   4      -0.297  16.440 -15.229  1.00 95.00           C  \nATOM     22  C   GLU A   4       1.221  16.477 -15.387  1.00 95.00           C  \nATOM     23  CB  GLU A   4      -0.895  17.810 -15.559  1.00 95.00           C  \nATOM     24  O   GLU A   4       1.747  16.166 -16.458  1.00 95.00           O  \nATOM     25  CG  GLU A   4      -2.410  17.803 -15.695  1.00 95.00           C  \nATOM     26  CD  GLU A   4      -3.133  17.893 -14.361  1.00 95.00           C  \nATOM     27  OE1 GLU A   4      -4.374  17.726 -14.329  1.00 95.00           O  \nATOM     28  OE2 GLU A   4      -2.453  18.133 -13.337  1.00 95.00           O  \nATOM     29  N   GLN A   5       1.887  16.695 -14.219  1.00 93.62           N  \nATOM     30  CA  GLN A   5       3.334  16.873 -14.262  1.00 93.62           C  \nATOM     31  C   GLN A   5       4.059  15.553 -14.011  1.00 93.62           C  \nATOM     32  CB  GLN A   5       3.779  17.917 -13.237  1.00 93.62           C  \nATOM     33  O   GLN A   5       5.091  15.279 -14.625  1.00 93.62           O  \nATOM     34  CG  GLN A   5       3.343  19.336 -13.576  1.00 93.62           C  \nATOM     35  CD  GLN A   5       3.767  20.347 -12.528  1.00 93.62           C  \nATOM     36  NE2 GLN A   5       2.872  21.273 -12.200  1.00 93.62           N  \nATOM     37  OE1 GLN A   5       4.890  20.297 -12.016  1.00 93.62           O  \nATOM     38  N   CYS A   6       3.505  14.659 -13.280  1.00 96.75           N  \nATOM     39  CA  CYS A   6       4.338  13.557 -12.811  1.00 96.75           C  \nATOM     40  C   CYS A   6       3.731  12.213 -13.195  1.00 96.75           C  \nATOM     41  CB  CYS A   6       4.519  13.631 -11.295  1.00 96.75           C  \nATOM     42  O   CYS A   6       4.383  11.175 -13.072  1.00 96.75           O  \nATOM     43  SG  CYS A   6       5.359  15.128 -10.734  1.00 96.75           S  \nATOM     44  N   CYS A   7       2.483  12.122 -13.651  1.00 96.31           N  \nATOM     45  CA  CYS A   7       1.817  10.864 -13.972  1.00 96.31           C  \nATOM     46  C   CYS A   7       2.425  10.228 -15.216  1.00 96.31           C  \nATOM     47  CB  CYS A   7       0.320  11.089 -14.181  1.00 96.31           C  \nATOM     48  O   CYS A   7       2.670   9.020 -15.244  1.00 96.31           O  \nATOM     49  SG  CYS A   7      -0.614   9.567 -14.456  1.00 96.31           S  \nATOM     50  N   THR A   8       2.724  11.025 -16.334  1.00 96.56           N  \nATOM     51  CA  THR A   8       3.221  10.484 -17.594  1.00 96.56           C  \nATOM     52  C   THR A   8       4.677  10.886 -17.818  1.00 96.56           C  \nATOM     53  CB  THR A   8       2.366  10.959 -18.782  1.00 96.56           C  \nATOM     54  O   THR A   8       5.268  10.545 -18.844  1.00 96.56           O  \nATOM     55  CG2 THR A   8       0.917  10.505 -18.633  1.00 96.56           C  \nATOM     56  OG1 THR A   8       2.402  12.391 -18.848  1.00 96.56           O  \nATOM     57  N   SER A   9       5.138  11.722 -16.800  1.00 95.31           N  \nATOM     58  CA  SER A   9       6.526  12.170 -16.844  1.00 95.31           C  \nATOM     59  C   SER A   9       7.218  11.959 -15.502  1.00 95.31           C  \nATOM     60  CB  SER A   9       6.602  13.644 -17.241  1.00 95.31           C  \nATOM     61  O   SER A   9       6.576  12.013 -14.451  1.00 95.31           O  \nATOM     62  OG  SER A   9       6.005  13.855 -18.509  1.00 95.31           O  \nATOM     63  N   ILE A  10       8.503  11.676 -15.634  1.00 96.19           N  \nATOM     64  CA  ILE A  10       9.284  11.514 -14.413  1.00 96.19           C  \nATOM     65  C   ILE A  10       9.360  12.846 -13.670  1.00 96.19           C  \nATOM     66  CB  ILE A  10      10.705  10.989 -14.716  1.00 96.19           C  \nATOM     67  O   ILE A  10       9.540  13.900 -14.286  1.00 96.19           O  \nATOM     68  CG1 ILE A  10      10.635   9.583 -15.324  1.00 96.19           C  \nATOM     69  CG2 ILE A  10      11.565  10.996 -13.450  1.00 96.19           C  \nATOM     70  CD1 ILE A  10      11.951   9.100 -15.920  1.00 96.19           C  \nATOM     71  N   CYS A  11       9.253  12.792 -12.491  1.00 97.75           N  \nATOM     72  CA  CYS A  11       9.428  13.940 -11.609  1.00 97.75           C  \nATOM     73  C   CYS A  11      10.556  13.696 -10.614  1.00 97.75           C  \nATOM     74  CB  CYS A  11       8.131  14.243 -10.860  1.00 97.75           C  \nATOM     75  O   CYS A  11      10.744  12.571 -10.146  1.00 97.75           O  \nATOM     76  SG  CYS A  11       6.814  14.887 -11.916  1.00 97.75           S  \nATOM     77  N   SER A  12      11.391  14.751 -10.368  1.00 97.75           N  \nATOM     78  CA  SER A  12      12.402  14.673  -9.320  1.00 97.75           C  \nATOM     79  C   SER A  12      11.793  14.921  -7.944  1.00 97.75           C  \nATOM     80  CB  SER A  12      13.522  15.681  -9.579  1.00 97.75           C  \nATOM     81  O   SER A  12      10.668  15.414  -7.837  1.00 97.75           O  \nATOM     82  OG  SER A  12      13.061  17.007  -9.383  1.00 97.75           O  \nATOM     83  N   LEU A  13      12.508  14.462  -6.963  1.00 97.50           N  \nATOM     84  CA  LEU A  13      12.088  14.723  -5.591  1.00 97.50           C  \nATOM     85  C   LEU A  13      11.910  16.219  -5.353  1.00 97.50           C  \nATOM     86  CB  LEU A  13      13.107  14.155  -4.600  1.00 97.50           C  \nATOM     87  O   LEU A  13      10.976  16.635  -4.662  1.00 97.50           O  \nATOM     88  CG  LEU A  13      12.743  14.255  -3.119  1.00 97.50           C  \nATOM     89  CD1 LEU A  13      11.526  13.389  -2.813  1.00 97.50           C  \nATOM     90  CD2 LEU A  13      13.926  13.850  -2.247  1.00 97.50           C  \nATOM     91  N   TYR A  14      12.790  17.031  -5.869  1.00 97.12           N  \nATOM     92  CA  TYR A  14      12.730  18.481  -5.726  1.00 97.12           C  \nATOM     93  C   TYR A  14      11.425  19.030  -6.291  1.00 97.12           C  \nATOM     94  CB  TYR A  14      13.920  19.142  -6.426  1.00 97.12           C  \nATOM     95  O   TYR A  14      10.798  19.904  -5.687  1.00 97.12           O  \nATOM     96  CG  TYR A  14      13.895  20.650  -6.374  1.00 97.12           C  \nATOM     97  CD1 TYR A  14      13.444  21.397  -7.460  1.00 97.12           C  \nATOM     98  CD2 TYR A  14      14.323  21.331  -5.239  1.00 97.12           C  \nATOM     99  CE1 TYR A  14      13.420  22.787  -7.417  1.00 97.12           C  \nATOM    100  CE2 TYR A  14      14.304  22.721  -5.186  1.00 97.12           C  \nATOM    101  OH  TYR A  14      13.831  24.815  -6.230  1.00 97.12           O  \nATOM    102  CZ  TYR A  14      13.851  23.439  -6.277  1.00 97.12           C  \nATOM    103  N   GLN A  15      10.992  18.537  -7.429  1.00 96.25           N  \nATOM    104  CA  GLN A  15       9.725  18.945  -8.028  1.00 96.25           C  \nATOM    105  C   GLN A  15       8.548  18.574  -7.131  1.00 96.25           C  \nATOM    106  CB  GLN A  15       9.554  18.309  -9.408  1.00 96.25           C  \nATOM    107  O   GLN A  15       7.629  19.372  -6.942  1.00 96.25           O  \nATOM    108  CG  GLN A  15      10.461  18.905 -10.477  1.00 96.25           C  \nATOM    109  CD  GLN A  15      10.359  18.180 -11.805  1.00 96.25           C  \nATOM    110  NE2 GLN A  15      10.233  18.941 -12.887  1.00 96.25           N  \nATOM    111  OE1 GLN A  15      10.393  16.947 -11.858  1.00 96.25           O  \nATOM    112  N   LEU A  16       8.544  17.455  -6.563  1.00 96.94           N  \nATOM    113  CA  LEU A  16       7.479  16.963  -5.696  1.00 96.94           C  \nATOM    114  C   LEU A  16       7.328  17.850  -4.465  1.00 96.94           C  \nATOM    115  CB  LEU A  16       7.762  15.520  -5.268  1.00 96.94           C  \nATOM    116  O   LEU A  16       6.215  18.051  -3.974  1.00 96.94           O  \nATOM    117  CG  LEU A  16       7.562  14.445  -6.336  1.00 96.94           C  \nATOM    118  CD1 LEU A  16       8.144  13.116  -5.866  1.00 96.94           C  \nATOM    119  CD2 LEU A  16       6.083  14.296  -6.676  1.00 96.94           C  \nATOM    120  N   GLU A  17       8.419  18.405  -3.998  1.00 97.44           N  \nATOM    121  CA  GLU A  17       8.427  19.216  -2.785  1.00 97.44           C  \nATOM    122  C   GLU A  17       7.643  20.511  -2.982  1.00 97.44           C  \nATOM    123  CB  GLU A  17       9.862  19.530  -2.357  1.00 97.44           C  \nATOM    124  O   GLU A  17       7.179  21.115  -2.012  1.00 97.44           O  \nATOM    125  CG  GLU A  17      10.593  18.347  -1.740  1.00 97.44           C  \nATOM    126  CD  GLU A  17      12.002  18.686  -1.279  1.00 97.44           C  \nATOM    127  OE1 GLU A  17      12.551  17.960  -0.420  1.00 97.44           O  \nATOM    128  OE2 GLU A  17      12.561  19.687  -1.781  1.00 97.44           O  \nATOM    129  N   ASN A  18       7.566  20.927  -4.176  1.00 95.81           N  \nATOM    130  CA  ASN A  18       6.817  22.144  -4.470  1.00 95.81           C  \nATOM    131  C   ASN A  18       5.333  21.979  -4.159  1.00 95.81           C  \nATOM    132  CB  ASN A  18       7.011  22.553  -5.932  1.00 95.81           C  \nATOM    133  O   ASN A  18       4.600  22.965  -4.070  1.00 95.81           O  \nATOM    134  CG  ASN A  18       8.410  23.066  -6.215  1.00 95.81           C  \nATOM    135  ND2 ASN A  18       8.925  22.762  -7.400  1.00 95.81           N  \nATOM    136  OD1 ASN A  18       9.023  23.730  -5.375  1.00 95.81           O  \nATOM    137  N   TYR A  19       4.898  20.845  -4.028  1.00 95.00           N  \nATOM    138  CA  TYR A  19       3.498  20.540  -3.758  1.00 95.00           C  \nATOM    139  C   TYR A  19       3.258  20.355  -2.263  1.00 95.00           C  \nATOM    140  CB  TYR A  19       3.065  19.281  -4.515  1.00 95.00           C  \nATOM    141  O   TYR A  19       2.133  20.085  -1.838  1.00 95.00           O  \nATOM    142  CG  TYR A  19       3.061  19.447  -6.016  1.00 95.00           C  \nATOM    143  CD1 TYR A  19       1.937  19.938  -6.678  1.00 95.00           C  \nATOM    144  CD2 TYR A  19       4.178  19.114  -6.772  1.00 95.00           C  \nATOM    145  CE1 TYR A  19       1.929  20.090  -8.061  1.00 95.00           C  \nATOM    146  CE2 TYR A  19       4.180  19.262  -8.156  1.00 95.00           C  \nATOM    147  OH  TYR A  19       3.048  19.900 -10.159  1.00 95.00           O  \nATOM    148  CZ  TYR A  19       3.052  19.751  -8.790  1.00 95.00           C  \nATOM    149  N   CYS A  20       4.307  20.403  -1.442  1.00 93.69           N  \nATOM    150  CA  CYS A  20       4.188  20.298   0.008  1.00 93.69           C  \nATOM    151  C   CYS A  20       3.814  21.641   0.624  1.00 93.69           C  \nATOM    152  CB  CYS A  20       5.496  19.793   0.618  1.00 93.69           C  \nATOM    153  O   CYS A  20       4.330  22.682   0.214  1.00 93.69           O  \nATOM    154  SG  CYS A  20       5.913  18.101   0.147  1.00 93.69           S  \nATOM    155  N   ASN A  21       2.734  21.772   1.371  1.00 86.81           N  \nATOM    156  CA  ASN A  21       2.222  22.922   2.107  1.00 86.81           C  \nATOM    157  C   ASN A  21       3.333  23.915   2.438  1.00 86.81           C  \nATOM    158  CB  ASN A  21       1.516  22.470   3.387  1.00 86.81           C  \nATOM    159  O   ASN A  21       4.385  23.528   2.950  1.00 86.81           O  \nATOM    160  CG  ASN A  21       0.291  21.621   3.109  1.00 86.81           C  \nATOM    161  ND2 ASN A  21       0.055  20.625   3.955  1.00 86.81           N  \nATOM    162  OD1 ASN A  21      -0.438  21.858   2.141  1.00 86.81           O  \nTER     163      ASN A  21                                                       \nEND   \n",
+                "binary": false
+              }
+            ],
+            "kwargs": {
+              "defaultRepresentation": true,
+              "ext": "pdb"
+            }
+          },
+          {
+            "component_index": 0,
+            "target": "compList",
+            "type": "call_method",
+            "methodName": "removeAllRepresentations",
+            "reconstruc_color_scheme": false,
+            "args": [],
+            "kwargs": {}
+          },
+          {
+            "component_index": 1,
+            "target": "compList",
+            "type": "call_method",
+            "methodName": "removeAllRepresentations",
+            "reconstruc_color_scheme": false,
+            "args": [],
+            "kwargs": {}
+          },
+          {
+            "component_index": 0,
+            "target": "compList",
+            "type": "call_method",
+            "methodName": "addRepresentation",
+            "reconstruc_color_scheme": false,
+            "args": [
+              "cartoon"
+            ],
+            "kwargs": {
+              "sele": "all",
+              "color": "blue"
+            }
+          },
+          {
+            "component_index": 1,
+            "target": "compList",
+            "type": "call_method",
+            "methodName": "addRepresentation",
+            "reconstruc_color_scheme": false,
+            "args": [
+              "cartoon"
+            ],
+            "kwargs": {
+              "sele": "all",
+              "color": "red"
+            }
+          }
+        ],
+        "_ngl_original_stage_parameters": {},
+        "_ngl_repr_dict": {},
+        "_ngl_serialize": true,
+        "_ngl_view_id": [],
+        "_player_dict": {},
+        "_scene_position": {},
+        "_scene_rotation": {},
+        "_synced_model_ids": [],
+        "_synced_repr_model_ids": [],
+        "layout": "IPY_MODEL_70835b06a5bb4f9d817f884d4c51697d",
+        "picked": {}
+      }
+    },
+    "20756283ac5c45588f5fb74dc1c2e7ff": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "724bbbf7e5244cd5bf0d6fa8ae336207": {
+      "model_name": "ImageModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_20756283ac5c45588f5fb74dc1c2e7ff",
+        "width": "900.0"
+      }
+    },
+    "46ff82f205304a20a95859019a32fff0": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "f1bd7a5b74f64a4ba9b38bb2342c62b8": {
+      "model_name": "DescriptionStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "6bc2430ea5d04e32844ea6f44859fd6b": {
+      "model_name": "PlayModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_46ff82f205304a20a95859019a32fff0",
+        "max": 0,
+        "style": "IPY_MODEL_f1bd7a5b74f64a4ba9b38bb2342c62b8"
+      }
+    },
+    "4f7d396c778f44778e4a7d867e81f582": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "7a95d248a68c4b62aab5980ced3b7f81": {
+      "model_name": "SliderStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "df6f137e0e474ddcae50aeda315a4d12": {
+      "model_name": "IntSliderModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_4f7d396c778f44778e4a7d867e81f582",
+        "max": 0,
+        "style": "IPY_MODEL_7a95d248a68c4b62aab5980ced3b7f81"
+      }
+    },
+    "e426bb9fbea445ae96824de55764951e": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "1fac7440cc92456e9c45a87998ce4aac": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_6bc2430ea5d04e32844ea6f44859fd6b",
+          "IPY_MODEL_df6f137e0e474ddcae50aeda315a4d12"
+        ],
+        "layout": "IPY_MODEL_e426bb9fbea445ae96824de55764951e"
+      }
+    },
+    "c42a3723339f45c280d1425a853232c1": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_6bc2430ea5d04e32844ea6f44859fd6b",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_df6f137e0e474ddcae50aeda315a4d12",
+          "value"
+        ]
+      }
+    },
+    "3111fd82eb004dd5928a1ab48b4d8252": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_6bc2430ea5d04e32844ea6f44859fd6b",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_f3317d30584542d19757900065021827",
+          "frame"
+        ]
+      }
+    },
+    "8d22bb6d249b4dc3b34205b139887402": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_6bc2430ea5d04e32844ea6f44859fd6b",
+          "max"
+        ],
+        "target": [
+          "IPY_MODEL_f3317d30584542d19757900065021827",
+          "max_frame"
+        ]
+      }
+    },
+    "5960d48f9ccb413da0ff55e702f73506": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_df6f137e0e474ddcae50aeda315a4d12",
+          "max"
+        ],
+        "target": [
+          "IPY_MODEL_f3317d30584542d19757900065021827",
+          "max_frame"
+        ]
+      }
+    },
+    "f2e8c6bea34c43698b9bde45f2a5f545": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "width": "34px"
+      }
+    },
+    "858cf75de5014fb9a7d49655679266d9": {
+      "model_name": "ButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "f1f0c29ebd8f49aaacc8bc2d2419ab13": {
+      "model_name": "ButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "compress",
+        "layout": "IPY_MODEL_f2e8c6bea34c43698b9bde45f2a5f545",
+        "style": "IPY_MODEL_858cf75de5014fb9a7d49655679266d9"
+      }
+    }
+  }
+}
+</script>
+<script type="application/vnd.jupyter.widget-view+json">
+{"version_major": 2, "version_minor": 0, "model_id": "b1d250a488904a38ab84622bf3a9bb7f"}
+</script>
+<script type="application/vnd.jupyter.widget-view+json">
+{"version_major": 2, "version_minor": 0, "model_id": "f3317d30584542d19757900065021827"}
+</script>
+
+</body>
+</html>

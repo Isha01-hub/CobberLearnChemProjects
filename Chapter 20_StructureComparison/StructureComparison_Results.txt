@@ -1,0 +1,11 @@
+Matched residues: 21
+C-alpha RMSD: 0.6860 Angstrom
+Interpretation: Excellent match
+Mean pLDDT: 95.49
+Minimum pLDDT: 86.81
+Maximum pLDDT: 97.75
+Mean residue distance: 0.5822 Angstrom
+Largest difference at residue: 8
+Maximum distance: 1.5299 Angstrom
+pLDDT at this residue: 96.56
+Confidence-distance correlation: -0.1296
