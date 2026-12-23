@@ -497,3 +497,11 @@ Among the evaluated classifiers, the RBF SVM achieved the highest mean cross-val
 The final model and graphical user interface demonstrate how machine learning can support chemical screening and environmental research prioritization.
 
 Rather than replacing experimental assays, this approach provides a computational method for identifying chemicals that may warrant additional biological and toxicological investigation.
+
+## Chapter 18 - CartPole Reinforcement Learning
+In this chapter, I implemented the CartPole-v1 environment using Gymnasium and compared random and rule-based policies over 20 episodes each. The random policy achieved an average reward of 26.80, while the rule-based policy achieved an average reward of 43.10, showing an improvement of approximately 60.82%.
+Both CartPole and CobberTitrator follow the same reinforcement learning cycle of observing a state, selecting an action, receiving a reward, and transitioning to a new state. However, CartPole focuses on balancing a pole, while CobberTitrator focuses on reaching the titration endpoint.
+The random actions in CartPole were similar to the early exploration episodes of CobberTitrator, where the agent does not yet have an effective strategy.
+I also observed variability between episodes due to differences in initial conditions and action selection. The standard deviation decreased from 20.47 for the random policy to 8.04 for the rule-based policy, showing that the rule-based approach was more consistent.
+Although the rule-based policy performed better, neither policy learned over time because no learning algorithm was implemented in this comparison.
+
