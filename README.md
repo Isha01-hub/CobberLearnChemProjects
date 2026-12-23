@@ -33,6 +33,12 @@ I added colored nodes and readable text, and compared the original tree with one
 I collected Group 1 atomic radii and first ionization energies from the Royal Society of Chemistry and saved the data with source links. I plotted the trend, standardized the two features, and used KMeans to form clusters with black Xs marking their centers. I also added a loop to try different cluster counts.
 With two clusters, lithium and sodium grouped together, while the other four alkali metals formed the second group. With three clusters, the groups were Li–Na, K–Rb, and Cs–Fr. I repeated the analysis with Group 2, where beryllium and magnesium grouped separately from calcium, strontium, barium, and radium. This helped me see how the selected properties and cluster count affect the grouping.
 
+## Chapter 11 – Gradient Descent
+In this chapter, I generated a noisy dataset using the equation y = 2x + 5 and trained a linear regression model using scikit-learn. The model obtained a slope of 1.8840 and an intercept of 5.1289, which were close to the original parameters.
+I also calculated the Mean Squared Error (MSE) for different combinations of slope and intercept. The best-fit line had an MSE of 3.3006, compared to 3.6206 for the true line and 52.9691 for the manually entered parameters.
+The loss landscape helped me visualize how different combinations of slope and intercept affect the error and how minimizing the loss improves the model fit.
+
+  
 ## Chapter 13: Artificial Neural Networks (ANNs)
 In this chapter, I explored how artificial neural networks can be used to predict the boiling points of alkanes. I compared linear regression with an artificial neural network to understand how different models learn relationships between input variables and boiling points.
 ### Activities Completed
