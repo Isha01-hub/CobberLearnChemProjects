@@ -37,7 +37,11 @@ With two clusters, lithium and sodium grouped together, while the other four alk
 In this chapter, I generated a noisy dataset using the equation y = 2x + 5 and trained a linear regression model using scikit-learn. The model obtained a slope of 1.8840 and an intercept of 5.1289, which were close to the original parameters.
 I also calculated the Mean Squared Error (MSE) for different combinations of slope and intercept. The best-fit line had an MSE of 3.3006, compared to 3.6206 for the true line and 52.9691 for the manually entered parameters.
 The loss landscape helped me visualize how different combinations of slope and intercept affect the error and how minimizing the loss improves the model fit.
-
+**Files:**
+- [Python code](GradientDescent/GradientDescent.py)
+- [Noisy data plot](GradientDescent/Noisy_Data.png)
+- [Linear regression plot](GradientDescent/Regression_Fit.png)
+- [Loss landscape](GradientDescent/Loss_Landscape.png)
   
 ## Chapter 13: Artificial Neural Networks (ANNs)
 In this chapter, I explored how artificial neural networks can be used to predict the boiling points of alkanes. I compared linear regression with an artificial neural network to understand how different models learn relationships between input variables and boiling points.
