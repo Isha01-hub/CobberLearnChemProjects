@@ -505,3 +505,10 @@ The random actions in CartPole were similar to the early exploration episodes of
 I also observed variability between episodes due to differences in initial conditions and action selection. The standard deviation decreased from 20.47 for the random policy to 8.04 for the rule-based policy, showing that the rule-based approach was more consistent.
 Although the rule-based policy performed better, neither policy learned over time because no learning algorithm was implemented in this comparison.
 
+## Chapter 19 - ImageClassifier
+In this chapter, I used the pretrained VGG16 convolutional neural network with ImageNet weights to classify an image of a Golden Retriever. I resized the image to 224 × 224 pixels, converted it into a numerical array, preprocessed the pixel values, and obtained the top five predicted classes.
+The model correctly identified the Golden Retriever with a confidence score of 65.52%. For the extension, I implemented a 70% confidence threshold. Although the highest-ranked prediction was correct, it was not accepted because its confidence was below the selected threshold.
+VGG16 identifies patterns such as edges, textures, shapes, and more complex visual features. This is similar to how chemists identify molecular structures by recognizing characteristic patterns in experimental data.
+One limitation of the pretrained model is that it can only predict classes from its training categories. Image quality, lighting, background, and unfamiliar objects can affect its predictions. A high confidence score also does not necessarily guarantee a correct classification.
+Image classification could be applied in chemistry to analyze microscopy images, identify particles, classify materials, and assist with quality control. However, automated predictions should be validated before being used in scientific decisions. Training data bias, incorrect classifications, transparency, and human oversight are important ethical considerations.
+This activity helped me understand how CNNs transform raw pixel data into meaningful predictions and why confidence thresholds are important when interpreting automated classifications.
